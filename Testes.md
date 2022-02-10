@@ -1,4 +1,4 @@
-Os testes end-to-end foram realizados no [https://demo.nopcommerce.com/](https://demo.nopcommerce.com/)``, site de compras de produtos diversos, abrangendo todo o processo de compra, desde:
+Os testes end-to-end foram realizados no [https://demo.nopcommerce.com/](https://demo.nopcommerce.com/), site de compras de produtos diversos, abrangendo todo o processo de compra, desde:
 
 * Login na plataforma;
 * Adição de produtos ao carrinho;
